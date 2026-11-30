@@ -1,0 +1,11 @@
+{
+  "name": "human-writing-rules",
+  "version": "1.0.0",
+  "description": "Writing rules that make Claude write like a person: no em dashes, no arrows, no AI vocabulary, no chatbot phrasing. Covers emails, LinkedIn, social captions, WhatsApp, website copy, proposals and blog articles.",
+  "author": {
+    "name": "Naresh Chaudhary"
+  },
+  "homepage": "https://github.com/dev-naresh608/anti-ai-writing-rules",
+  "repository": "https://github.com/dev-naresh608/anti-ai-writing-rules",
+  "keywords": ["writing", "anti-slop", "ai-writing", "copywriting", "cold-email", "linkedin"]
+}

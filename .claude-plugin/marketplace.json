@@ -1,0 +1,14 @@
+{
+  "name": "anti-ai-writing-rules",
+  "owner": {
+    "name": "Naresh Chaudhary"
+  },
+  "description": "A writing rulebook that makes AI write like a person.",
+  "plugins": [
+    {
+      "name": "human-writing-rules",
+      "source": "./",
+      "description": "Writing rules that make Claude write like a person: no em dashes, no arrows, no AI vocabulary, no chatbot phrasing."
+    }
+  ]
+}
